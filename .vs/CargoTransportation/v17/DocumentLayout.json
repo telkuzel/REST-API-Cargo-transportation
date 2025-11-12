@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\controllers\\transportunitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\controllers\\transportunitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\repository\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\repository\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\repository\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\repository\\transportunitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\repository\\transportunitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|d:\\\u0432\u0443\u0437\\\u0430\u0438\u0441\u0434\\cargotransportation\\cargotransportation\\repository\\truckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E03E2B54-0F96-4BCB-9F0F-69D8C55F2302}|CargoTransportation\\CargoTransportation.csproj|solutionrelative:cargotransportation\\repository\\truckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Program.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Program.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Program.cs",
+              "RelativeToolTip": "CargoTransportation\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T16:14:07.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransportUnitController.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Controllers\\TransportUnitController.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Controllers\\TransportUnitController.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Controllers\\TransportUnitController.cs",
+              "RelativeToolTip": "CargoTransportation\\Controllers\\TransportUnitController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-16T13:58:51.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Repository\\AccountRepository.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\AccountRepository.cs",
+              "RelativeToolTip": "CargoTransportation\\Repository\\AccountRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T16:30:26.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CargoRepository.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\CargoRepository.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Repository\\CargoRepository.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\CargoRepository.cs",
+              "RelativeToolTip": "CargoTransportation\\Repository\\CargoRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAA9wD0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T16:30:10.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TransportUnitRepository.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\TransportUnitRepository.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Repository\\TransportUnitRepository.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\TransportUnitRepository.cs",
+              "RelativeToolTip": "CargoTransportation\\Repository\\TransportUnitRepository.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T16:30:06.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TruckRepository.cs",
+              "DocumentMoniker": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\TruckRepository.cs",
+              "RelativeDocumentMoniker": "CargoTransportation\\Repository\\TruckRepository.cs",
+              "ToolTip": "D:\\\u0432\u0443\u0437\\\u0410\u0438\u0421\u0414\\CargoTransportation\\CargoTransportation\\Repository\\TruckRepository.cs",
+              "RelativeToolTip": "CargoTransportation\\Repository\\TruckRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T16:30:02.87Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
